@@ -1,0 +1,11 @@
+
+html,body,#map{height:100%;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+header{position:absolute;z-index:1000;left:10px;top:10px;background:rgba(255,255,255,0.95);padding:8px 10px;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,0.2)}
+.brand{font-weight:700;color:#ef6c00}
+.brand .small{font-weight:400;font-size:12px;color:#666; margin-left:6px}
+.controls{display:flex;align-items:center;gap:8px;margin-top:6px}
+.controls label{font-size:13px}
+.controls select{padding:4px;border-radius:4px;border:1px solid #ccc}
+#map{position:fixed;left:0;right:0;top:0;bottom:0}
+.leaflet-popup-content-wrapper{font-size:14px}
+.legend{background:#fff;padding:8px;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,0.2);}

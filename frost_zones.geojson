@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "Frost Zone East", "notes": "Seasonal weight limits apply Mar-April"}, "geometry": {"type": "Polygon", "coordinates": [[[-88.0, 42.7], [-87.0, 42.7], [-87.0, 43.7], [-88.0, 43.7], [-88.0, 42.7]]]}}]}

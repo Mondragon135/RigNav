@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "I-94 Weigh Station", "direction": "eastbound"}, "geometry": {"type": "Point", "coordinates": [-88.1085, 43.0389]}}, {"type": "Feature", "properties": {"name": "US-18 Weigh Station", "direction": "both"}, "geometry": {"type": "Point", "coordinates": [-89.0, 43.3]}}]}
